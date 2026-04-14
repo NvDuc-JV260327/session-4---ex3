@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header {
+    width: 600px;
+    margin: 30px auto;
+    margin-left: 10%;
+}
+.form {
+    width: 600px;
+    margin: auto;
+    line-height: 30px;
+}
+.form label {
+    font-weight: bold;
+}
+.form input , .form textarea {
+    width: 600px;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+.submit {
+    width: 600px;
+    background-color: chartreuse;
+    border: 0;
+    border-radius: 4px;
+    padding: 5px;
+}
